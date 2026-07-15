@@ -1,0 +1,114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#F5EFE9;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:20px;
+
+}
+
+main{
+
+    width:100%;
+    max-width:430px;
+
+}
+
+.convite-container{
+
+    position:relative;
+
+    width:100%;
+
+}
+
+.convite{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+/* ========================= */
+/* ÁREAS CLICÁVEIS           */
+/* ========================= */
+
+.area{
+
+    position:absolute;
+
+    cursor:pointer;
+
+    background:transparent;
+
+    border-radius:12px;
+
+    transition:.2s;
+
+}
+
+/* Ative apenas para testar */
+/*
+.area:hover{
+
+    background:rgba(255,0,0,.25);
+
+}
+*/
+
+/* CONFIRMAR PRESENÇA */
+
+.confirmar{
+
+    left:28%;
+
+    top:74.8%;
+
+    width:16%;
+
+    height:13%;
+
+}
+
+/* LOCALIZAÇÃO */
+
+.localizacao{
+
+    left:45.5%;
+
+    top:74.8%;
+
+    width:16%;
+
+    height:13%;
+
+}
+
+@media(max-width:430px){
+
+    body{
+
+        padding:10px;
+
+    }
+
+}
